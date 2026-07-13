@@ -92,16 +92,3 @@ CSV Log + Annotated Video
 - Pandas
 
 ---
-
-## Future Improvements
-
-- Support multiple restricted zones
-- Improve real-time performance using GPU inference
-- Support live CCTV streams
-- Add a dashboard for reviewing intrusion logs
-
----
-
-## Author
-
-Developed as a self-project to explore computer vision techniques for real-time surveillance and intrusion detection.
